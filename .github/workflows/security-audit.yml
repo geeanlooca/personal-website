@@ -21,14 +21,7 @@ jobs:
                   cache: npm
                   cache-dependency-path: |
                       package-lock.json
-                      animations/gmanim/package-lock.json
             - name: install dependencies
               run: npm ci
             - name: audit site dependencies
-              run: npm audit --audit-level=high
-            - name: install animation dependencies
-              working-directory: animations/gmanim
-              run: npm ci
-            - name: audit animation dependencies
-              working-directory: animations/gmanim
               run: npm audit --audit-level=high

@@ -4,8 +4,7 @@
   "description": "Gianluca Marcon's personal website, built with Eleventy, Nunjucks, and Markdown.",
   "scripts": {
     "build": "eleventy",
-    "start": "eleventy --serve",
-    "build:all": "cd animations/gmanim && npm run build && cd ../.. && npm run build"
+    "start": "eleventy --serve"
   },
   "keywords": [],
   "author": "",
